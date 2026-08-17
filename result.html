@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pose Detection Result</title>
+  <link rel="stylesheet" href="./css/result.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="result-body">
+
+  <!-- Navbar -->
+  <header class="main-header">
+    <div class="logo">🧘 YogaPoseAI</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="pose_detection.html">Try Again</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Pose Result -->
+  <section class="result-section">
+    <h1 class="result-title">🧘 Pose Detected!</h1>
+    <p class="result-subtitle">Our AI thinks your pose is:</p>
+
+    <div class="pose-result-card">
+      <img src="assets/images/tree-pose.png" alt="Detected Pose" class="pose-image">
+      <h2 id="detected-pose-name" class="pose-name">Tree Pose 🌳</h2>
+      <p class="pose-feedback">Great job! Your posture looks strong and balanced. Keep your back straight and focus on breathing. 🙏</p>
+    </div>
+
+    <div class="result-buttons">
+      <a href="pose_detection.html" class="btn-try-again">🔄 Try Another Pose</a>
+      <a href="index.html" class="btn-home">🏠 Back to Home</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <footer class="footer-section" id="contact">
+    <h2>📬 Contact Us</h2>
+    <form class="contact-form" action="#" method="POST">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="👤 Your Name" required />
+        <input type="email" name="email" placeholder="📧 Your Email" required />
+      </div>
+      <div class="form-group">
+        <input type="tel" name="mobile" placeholder="📱 Mobile Number" required pattern="[0-9]{10}" />
+      </div>
+      <div class="form-group">
+        <textarea name="message" rows="4" placeholder="📝 Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">🚀 Send Message</button>
+    </form>
+    <p class="footer-copy">© 2025 YogaPoseAI. All rights reserved.</p>
+  </footer>
+
+  <script src="./js/result.js"></script>
+</body>
+</html>

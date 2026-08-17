@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yoga Pose Detection</title>
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="index-body">
+  <header class="main-header">
+    <div class="logo">🧘 YogaPoseAI</div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero-section" id="home">
+    <div class="hero-content">
+      <h1>Detect Your Yoga Poses with AI 🧠</h1>
+      <p>Real-time pose analysis powered by AI to improve your form, anytime, anywhere.</p>
+      <a href="pose_detection.html" class="btn-start">Start Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="assets/images/yoga-hero.png" alt="Yoga Pose" />
+    </div>
+  </section>
+
+  <section class="features-section" id="features">
+    <h2>🌟 Features</h2>
+    <div class="features-grid">
+      <div class="feature-card">📷 Real-Time Camera Detection</div>
+      <div class="feature-card">🧍 Upload Yoga Pose Image</div>
+      <div class="feature-card">✅ Instant Feedback & Suggestions</div>
+      <div class="feature-card">📊 Track Your Pose Accuracy</div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how-it-works">
+    <h2>⚙️ How It Works</h2>
+    <ol class="steps-list">
+      <li>📸 Stand in front of your webcam or upload an image</li>
+      <li>🧠 Our AI detects your pose instantly</li>
+      <li>📈 Get real-time feedback to improve posture</li>
+    </ol>
+  </section>
+
+  <footer class="footer-section" id="contact">
+    <h2>📬 Contact Us</h2>
+    <form class="contact-form" action="#" method="POST">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="👤 Your Name" required />
+        <input type="email" name="email" placeholder="📧 Your Email" required />
+      </div>
+      <div class="form-group">
+        <input type="tel" name="mobile" placeholder="📱 Mobile Number" required pattern="[0-9]{10}" />
+      </div>
+      <div class="form-group">
+        <textarea name="message" rows="4" placeholder="📝 Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">🚀 Send Message</button>
+    </form>
+    <p class="footer-copy">© 2025 YogaPoseAI. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

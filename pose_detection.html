@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detect Your Yoga Pose</title>
+  <link rel="stylesheet" href="./css/pose_detection.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="pose-body">
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="logo">🧘 YogaPoseAI</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how-it-works">How it Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Pose Detection Section -->
+  <section class="pose-section">
+    <h1 class="pose-title">📸 Yoga Pose Detection</h1>
+    <p class="pose-subtitle">Choose an image or use your webcam to detect your pose</p>
+
+    <div class="pose-controls">
+      <!-- Upload Section -->
+      <div class="upload-box">
+        <div class="custom-file-input">
+          <label for="pose-upload" class="upload-btn">📁 Choose Pose Image</label>
+          <input type="file" id="pose-upload" accept="image/*" class="file-input" />
+        </div>
+      </div>
+
+      <!-- Camera Section -->
+      <div class="camera-box">
+        <button id="start-camera" class="camera-btn">🎥 Start Camera</button>
+        <video id="video-preview" autoplay playsinline></video>
+        <button id="capture-pose" class="capture-btn">📸 Capture Pose</button>
+      </div>
+    </div>
+
+    <div class="preview-area">
+      <h3>🧍 Detected Image Preview</h3>
+      <canvas id="pose-canvas"></canvas>
+      <a href="result.html" class="btn-result">🔍 Show Result</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <footer class="footer-section" id="contact">
+    <h2>📬 Contact Us</h2>
+    <form class="contact-form" action="#" method="POST">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="👤 Your Name" required />
+        <input type="email" name="email" placeholder="📧 Your Email" required />
+      </div>
+      <div class="form-group">
+        <input type="tel" name="mobile" placeholder="📱 Mobile Number" required pattern="[0-9]{10}" />
+      </div>
+      <div class="form-group">
+        <textarea name="message" rows="4" placeholder="📝 Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">🚀 Send Message</button>
+    </form>
+    <p class="footer-copy">© 2025 YogaPoseAI. All rights reserved.</p>
+  </footer>
+
+  <script src="js/capture.js"></script>
+</body>
+</html>
